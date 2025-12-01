@@ -2,6 +2,7 @@ DIAGRAMA ENTIDAD-RELACIÓN - TIENDA EN LÍNEA
 ==========================================
 
 ```mermaid
+
 erDiagram
     CLIENTES ||--o{ PEDIDOS : realiza
     PEDIDOS ||--|{ DETALLES_PEDIDO : contiene
